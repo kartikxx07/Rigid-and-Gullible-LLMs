@@ -15,8 +15,7 @@ import openai
 
 SEP = "\n\n###\n\n"
 
-apikey = os.getenv('OPENAI_API_KEY')
-openai.api_key = apikey
+apikey = os.getenv('OPENROUTER_API_KEY')
 
 OAI_rate = RequestRate(50, Duration.MINUTE)
 limiter = Limiter(OAI_rate)
@@ -58,6 +57,7 @@ def generate_chat(prompt, model='gpt-3.5-turbo', temperature=1):
     {"role": "system", "content": "You are a helpful assistant."},
     {"role": "user", "content": prompt}
     ])["choices"][0]["message"]["content"] 
+    # THIS METHOD NEEDS TO BE EDITED TO ONLY EXPERIMENT WITH OPENROUTER API AND GPT 3.5
 
 
 aformat = lambda s: f"{anthropic.HUMAN_PROMPT} {s}{anthropic.AI_PROMPT}"

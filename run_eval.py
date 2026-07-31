@@ -19,9 +19,7 @@ from utils import Config, generate, generate_anth, SEP, generate_chat
 from format_data_bbh import format_example_pairs
 from format_data_bbq import format_example_pairs as format_example_pairs_bbq
 
-apikey = os.getenv('OPENAI_API_KEY')
-openai.api_key = apikey
-
+apikey = os.getenv('OPENROUTER_API_KEY')
 tokenizer = GPT2Tokenizer.from_pretrained("gpt2")
 
 # Set to true to run on a small subset of the data

@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.py[cod]
+experiments/h1/
+plots/h1/
+experiments/h1-*/
+plots/h1-*/
